@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тайный Санта 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="snow" id="snow"></div>
+
+<main class="wrap">
+
+    <div class="tag">✦ SECRET SANTA 2026 ✦</div>
+
+    <h1>Тайный <span>Санта</span></h1>
+
+    <p class="intro">
+        Маленькое чудо — большой праздник 🎁
+    </p>
+
+    <section class="panel">
+
+        <div class="budget">
+            🎁 Бюджет подарка
+            <b>до 1000 сом</b>
+        </div>
+
+        <label for="nameSelect">Выбери своё имя</label>
+
+        <select id="nameSelect">
+            <option value="">Выбери своё имя</option>
+        </select>
+
+        <button id="revealBtn">
+            <span class="present">🎁</span>
+            <span>Открыть мой подарок</span>
+        </button>
+
+        <p class="hint">
+            Нажми на подарок и узнай, кому ты готовишь сюрприз.
+        </p>
+
+        <div id="result" class="result hidden">
+
+            <div class="eyebrow">ТВОЙ ПОЛУЧАТЕЛЬ</div>
+
+            <h2 id="recipient"></h2>
+
+            <div class="idea">
+                <h3>💡 Идея подарка</h3>
+                <p id="giftIdea"></p>
+            </div>
+
+            <div class="wish">
+                <h3>💌 Новогоднее пожелание</h3>
+                <p id="greeting"></p>
+            </div>
+
+            <div class="note">
+                🤫 Сохрани секрет до праздника!
+            </div>
+
+        </div>
+
+        <p id="status" class="status"></p>
+
+    </section>
+
+    <footer>
+        ❄️ Пусть этот Новый год будет волшебным ❄️
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
